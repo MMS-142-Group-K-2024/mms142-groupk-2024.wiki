@@ -3,15 +3,16 @@
 ## I. Subpage Teams and Branch Management
 - Will each subpage have a pod team? a.k.a few people to work on the pages: Abstract, Intro, Challenges, etc.? If so, it’s important you discuss who will create a new branch for each, check Section I.  
 - IMPORTANT TO be aware who edits what or who is responsible for what so we avoid overwriting each other’s code or making a mess.  
-- REMEMBER THIS FIRST ALWAYS:  
-  - So, first, one of you in your pod team will add an edit to your assigned files in our main branch:  
+
+
+###REMEMBER THIS FIRST ALWAYS:  
+  - So, first, one of you in your pod team will add an edit to your assigned files in our main branch.  
 
 ### BUT
 - When committing your first change a.k.a. SAVING your first update of our code, choose the second longer one that says  
   “Create a new branch for this commit and start a pull request.”  
-- Notice that I changed the “anaricamaemendoza-patch-1” to a more specific name:  
-  “anaricamaemendoza-abstract-styling” or it could just be “anaricamaemendoza-abstract-html”  
-- Our format could be “yourname-file” meaning the file you created branches for or “yourname-feature” where feature is the task you’re working on.  
+- I changed the “anaricamaemendoza-patch-1” to a more specific name: “anaricamaemendoza-abstract-styling” or it could just be “anaricamaemendoza-abstract-html”  
+- Therefore, our format could be “yourname-file” meaning the file you created branches for or “yourname-feature” where feature is the task you’re working on.  
 
 ### Again
 - When you create a clone branch instead of directly committing/saving to our main branch, you won’t overwrite the existing styles that we already have (the stuff I did last night). It’s important we have a copy of the main working one before we merge new codes.  
@@ -62,7 +63,7 @@
 ```html
 <p>Agriculture has been facing numerous challenges in recent years, including climate change and resource scarcity. <a href="https://example.com">Click here to read more</a> about how these factors are impacting global food production.</p>
 
-```markdown
+```
 ```
 
 ---
