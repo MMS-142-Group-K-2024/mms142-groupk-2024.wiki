@@ -5,7 +5,7 @@
 - IMPORTANT TO be aware who edits what or who is responsible for what so we avoid overwriting each other’s code or making a mess.  
 
 
-###REMEMBER THIS FIRST ALWAYS:  
+### REMEMBER THIS FIRST ALWAYS:  
   - So, first, one of you in your pod team will add an edit to your assigned files in our main branch.  
 
 ### BUT
