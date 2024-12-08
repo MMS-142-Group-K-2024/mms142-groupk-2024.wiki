@@ -64,7 +64,6 @@
 <p>Agriculture has been facing numerous challenges in recent years, including climate change and resource scarcity. <a href="https://example.com">Click here to read more</a> about how these factors are impacting global food production.</p>
 
 ```
-```
 
 ---
 
